@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Kita - Asri, Maju, Sejahtera</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#beranda" class="nav-logo">
+                <img src="images/logo.png" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Desa Kita</span>
+                    <span class="logo-tagline">Asri • Maju • Sejahtera</span>
+                </div>
+            </a>
+            <input type="checkbox" id="menuToggle" class="menu-toggle">
+            <label for="menuToggle" class="menu-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#potensi">Potensi</a></li>
+                <li><a href="#wisata">Wisata</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#lokasi">Alamat</a></li>
+                <li><a href="#komentar">Komentar</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Selamat Datang di</p>
+            <h1 class="hero-title">Desa Kita</h1>
+            <p class="hero-description">
+                Keindahan alam pedesaan yang asri, udara segar, 
+                dan kehidupan yang penuh kedamaian.
+            </p>
+            <a href="#profil" class="btn-primary">Jelajahi Desa</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll ke bawah</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="profil" id="profil">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Profil</span>
+                <h2 class="section-title">Mengenal Desa Kita</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="profil-grid">
+                <div class="profil-image">
+                    <img src="images/tentang.jpg" alt="Pemandangan Desa">
+                    <div class="image-badge">
+                        <span class="badge-number">15+</span>
+                        <span class="badge-text">Tahun Berdiri</span>
+                    </div>
+                </div>
+                <div class="profil-content">
+                    <h3>Desa yang Asri dan Damai</h3>
+                    <p>
+                        Desa Kita terletak di kaki pegunungan dengan pemandangan 
+                        sawah yang membentang luas. Dikenal dengan keramahan warganya 
+                        dan kelestarian alam yang terjaga dengan baik.
+                    </p>
+                    <p>
+                        Dengan udara yang segar dan lingkungan yang hijau, desa ini 
+                        menjadi tempat yang sempurna untuk menikmati kehidupan pedesaan 
+                        yang autentik dan menenangkan.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">1.250</span>
+                            <span class="stat-label">Penduduk</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">320</span>
+                            <span class="stat-label">Kepala Keluarga</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">85</span>
+                            <span class="stat-label">Hektar Sawah</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Dusun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POTENSI -->
+    <section class="potensi" id="potensi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Potensi</span>
+                <h2 class="section-title">Potensi Desa Kita</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="potensi-grid">
+                <div class="potensi-card">
+                    <div class="potensi-icon">🌾</div>
+                    <h4>Pertanian Organik</h4>
+                    <p>Padi, jagung, dan sayur organik tanpa pestisida kimia.</p>
+                </div>
+                <div class="potensi-card">
+                    <div class="potensi-icon">🎭</div>
+                    <h4>Kesenian Tradisional</h4>
+                    <p>Tari, gamelan, dan kerajinan tangan khas daerah.</p>
+                </div>
+                <div class="potensi-card">
+                    <div class="potensi-icon">🏕️</div>
+                    <h4>Wisata Alam</h4>
+                    <p>Trekking, camping, dan menikmati pemandangan alam.</p>
+                </div>
+                <div class="potensi-card">
+                    <div class="potensi-icon">📚</div>
+                    <h4>Edukasi Lingkungan</h4>
+                    <p>Program pendidikan pertanian berkelanjutan.</p>
+                </div>
+                <div class="potensi-card">
+                    <div class="potensi-icon">🤝</div>
+                    <h4>Gotong Royong</h4>
+                    <p>Tradisi kerja bersama membangun fasilitas desa.</p>
+                </div>
+                <div class="potensi-card">
+                    <div class="potensi-icon">🌱</div>
+                    <h4>Penghijauan</h4>
+                    <p>Penanaman pohon untuk menjaga kelestarian lingkungan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WISATA -->
+    <section class="wisata" id="wisata">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Wisata</span>
+                <h2 class="section-title">Destinasi Wisata</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="wisata-grid">
+                <div class="wisata-card">
+                    <img src="images/galeri1.jpg" alt="Sawah">
+                    <div class="wisata-info">
+                        <h4>Sawah Terasering</h4>
+                        <p>Hamparan hijau yang memanjakan mata.</p>
+                    </div>
+                </div>
+                <div class="wisata-card">
+                    <img src="images/galeri2.jpg" alt="Sungai">
+                    <div class="wisata-info">
+                        <h4>Sungai Jernih</h4>
+                        <p>Tempat bermain air yang menyegarkan.</p>
+                    </div>
+                </div>
+                <div class="wisata-card">
+                    <img src="images/galeri3.jpg" alt="Rumah Adat">
+                    <div class="wisata-info">
+                        <h4>Rumah Adat</h4>
+                        <p>Warisan budaya yang masih terjaga.</p>
+                    </div>
+                </div>
+                <div class="wisata-card">
+                    <img src="images/galeri4.jpg" alt="Petani">
+                    <div class="wisata-info">
+                        <h4>Wisata Petani</h4>
+                        <p>Pengalaman menanam & panen bersama.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="galeri" id="galeri">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📸 Galeri</span>
+                <h2 class="section-title">Galeri Desa</h2>
+                <p class="section-desc">Potret keindahan dan kehidupan Desa Kita.</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="galeri-grid">
+                <div class="galeri-item">
+                    <img src="images/galeri1.jpg" alt="Sawah Hijau">
+                    <div class="galeri-overlay">
+                        <h4>Hamparan Sawah</h4>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="images/galeri2.jpg" alt="Sungai">
+                    <div class="galeri-overlay">
+                        <h4>Sungai Jernih</h4>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="images/galeri3.jpg" alt="Rumah Adat">
+                    <div class="galeri-overlay">
+                        <h4>Rumah Adat</h4>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="images/galeri4.jpg" alt="Petani">
+                    <div class="galeri-overlay">
+                        <h4>Petani Rajin</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOKASI -->
+    <section class="lokasi" id="lokasi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📍 Alamat</span>
+                <h2 class="section-title">Temukan Lokasi Kami</h2>
+                <p class="section-desc">Kunjungi dan kenali lokasi Desa Kita.</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="lokasi-card">
+                <div class="lokasi-info">
+                    <h3>Desa Kita</h3>
+                    <div class="lokasi-detail">
+                        <div class="detail-item">
+                            <strong>Alamat:</strong>
+                            <p>Jl. Raya Pulorejo, Mergelo, Kec. Prajurit Kulon, Kota Mojokerto, Jawa Timur</p>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Lokasi Peta:</strong>
+                            <p>SMK Negeri 2 Mojokerto</p>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/?q=SMK+Negeri+2+Mojokerto" target="_blank" class="btn-maps">
+                        Buka Google Maps ↗
+                    </a>
+                </div>
+                <div class="lokasi-map">
+                    <iframe 
+                        src="https://www.google.com/maps?q=SMK+Negeri+2+Kota+Mojokerto&output=embed"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KOMENTAR -->
+    <section class="komentar" id="komentar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💬 Testimoni</span>
+                <h2 class="section-title">Komentar Pengunjung</h2>
+                <p class="section-desc">Apa kata mereka tentang Desa Kita?</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="komentar-list">
+                <div class="komentar-item">
+                    <div class="komentar-avatar">
+                        <img src="images/avatar1.jpg" alt="Nabila">
+                    </div>
+                    <div class="komentar-content">
+                        <div class="komentar-header">
+                            <h4 class="komentar-nama">Nabila Putri</h4>
+                            <span class="komentar-waktu">2 hari yang lalu</span>
+                        </div>
+                        <p class="komentar-text">Desanya bagus banget! Pemandangannya bikin adem 🌿</p>
+                    </div>
+                </div>
+                <div class="komentar-item">
+                    <div class="komentar-avatar">
+                        <img src="images/avatar2.jpg" alt="Rizky">
+                    </div>
+                    <div class="komentar-content">
+                        <div class="komentar-header">
+                            <h4 class="komentar-nama">Rizky Ardiansyah</h4>
+                            <span class="komentar-waktu">4 hari yang lalu</span>
+                        </div>
+                        <p class="komentar-text">Semoga Desa Kita semakin maju!</p>
+                    </div>
+                </div>
+                <div class="komentar-item">
+                    <div class="komentar-avatar">
+                        <img src="images/avatar3.jpg" alt="Siti">
+                    </div>
+                    <div class="komentar-content">
+                        <div class="komentar-header">
+                            <h4 class="komentar-nama">Siti Aminah</h4>
+                            <span class="komentar-waktu">1 minggu yang lalu</span>
+                        </div>
+                        <p class="komentar-text">Udara segar, warga ramah. Cocok untuk liburan keluarga! 🏡</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="komentar-form-card">
+                <h3 class="form-title">Tulis Komentar</h3>
+                <form class="komentar-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama kamu" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Tulis komentar kamu..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Komentar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak" id="kontak">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📞 Kontak</span>
+                <h2 class="section-title">Hubungi Kami</h2>
+                <p class="section-desc">Ikuti dan hubungi Desa Kita melalui media sosial.</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="social-grid">
+                <a href="https://wa.me/6289528864141" target="_blank" class="social-card">
+                    <div class="social-icon">💬</div>
+                    <div class="social-info">
+                        <h4>WhatsApp</h4>
+                        <p>0895-2886-4141</p>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+                <a href="https://tiktok.com/@desakita" target="_blank" class="social-card">
+                    <div class="social-icon">🎵</div>
+                    <div class="social-info">
+                        <h4>TikTok</h4>
+                        <p>@desakita</p>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+                <a href="https://instagram.com/desakita" target="_blank" class="social-card">
+                    <div class="social-icon">📷</div>
+                    <div class="social-info">
+                        <h4>Instagram</h4>
+                        <p>@desakita</p>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Logo" class="footer-logo">
+                    <h3>Desa Kita</h3>
+                    <p class="footer-tagline">Asri • Maju • Sejahtera</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#profil">Profil</a></li>
+                        <li><a href="#potensi">Potensi</a></li>
+                        <li><a href="#galeri">Galeri</a></li>
+                        <li><a href="#lokasi">Alamat</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-quote">
+                    <p>"Mari bersama membangun desa yang lebih baik."</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Desa Kita. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+          </html>
